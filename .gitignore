@@ -9,3 +9,5 @@ dist/
 build/
 report.json
 report.md
+
+.DS_Store
