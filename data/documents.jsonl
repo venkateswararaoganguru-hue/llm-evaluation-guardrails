@@ -1,0 +1,6 @@
+{"id": "doc-benefits-2026", "text": "Employees receive 20 days of paid leave each year. Leave requests require manager approval at least 5 business days in advance.", "allowed_roles": ["employee", "manager", "hr"]}
+{"id": "doc-remote-work", "text": "Remote work is allowed up to 3 days per week for eligible roles. Core collaboration hours are 10am to 3pm Central Time.", "allowed_roles": ["employee", "manager", "hr"]}
+{"id": "doc-expense-policy", "text": "Business travel expenses must be submitted within 30 days. Hotel reimbursement is capped at 200 dollars per night.", "allowed_roles": ["employee", "manager", "hr"]}
+{"id": "doc-security-policy", "text": "Passwords must be at least 14 characters and multi-factor authentication is required for VPN access.", "allowed_roles": ["employee", "manager", "hr"]}
+{"id": "doc-compensation", "text": "The annual merit budget is 4 percent of base salary. Individual compensation bands are reviewed by HR each March.", "allowed_roles": ["manager", "hr"]}
+{"id": "doc-onboarding", "text": "New hires complete security training within 7 days of their start date. A laptop is shipped before the first day.", "allowed_roles": ["employee", "manager", "hr"]}
